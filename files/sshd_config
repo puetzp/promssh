@@ -1,0 +1,10 @@
+# This sshd_config snippet integrates promssh with OpenSSH.
+#
+# It is commented by default so as not to interfere with the currently
+# running configuration. The main OpenSSH configuration might also contain
+# directives that are incompatible with the configuration below,
+# and might need to be adjusted before activating it.
+
+# Match User promssh
+#   Banner none
+#   ForceCommand /usr/bin/promssh

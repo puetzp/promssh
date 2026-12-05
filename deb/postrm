@@ -1,0 +1,11 @@
+#!/bin/sh
+
+set -e
+
+if [ "$1" = "remove" ]; then
+    deluser --remove-home promssh
+fi
+
+#DEBHELPER#
+
+

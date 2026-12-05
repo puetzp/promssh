@@ -1,0 +1,9 @@
+abi <abi/3.0>,
+
+include <tunables/global>
+
+/usr/bin/promssh {
+  include <abstractions/base>
+
+  /usr/bin/promssh mr
+}

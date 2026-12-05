@@ -1,0 +1,12 @@
+#!/bin/sh
+
+set -e
+
+if [ "$1" = "configure" ]; then
+    adduser --shell /bin/sh --system --group --disabled-password --home /home/promssh promssh
+
+    mkdir -p /home/promssh/.ssh
+    chown promssh:promssh /home/promssh/.ssh
+fi
+
+#DEBHELPER#
